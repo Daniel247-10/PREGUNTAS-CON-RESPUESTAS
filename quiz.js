@@ -13,6 +13,13 @@
     "use strict";
 
     var aciertos = {};   // registro de respuestas: index -> true/false
+    
+    // Obtener el nombre del cuestionario desde la URL
+    function getQuizName() {
+        const path = window.location.pathname;
+        const filename = path.split('/').pop().replace('.html', '');
+        return filename;
+    }
 
     function shuffleArray(array) {
         const shuffled = array.slice();
@@ -233,6 +240,18 @@
         }
 
         aciertos[index] = (idxElegido === item.correct);
+        
+        // Verificar si se completaron todas las preguntas visibles
+        const totalPreguntas = Math.min(window.quizData.length, LIMITE_GRATIS);
+        const respondidas = Object.keys(aciertos).length;
+        
+        if (respondidas === totalPreguntas) {
+            // Marcar como completado en localStorage
+            const quizName = getQuizName();
+            try {
+                localStorage.setItem("quizCompletado_" + quizName, "1");
+            } catch (e) {}
+        }
     }
 
     if (document.readyState === "loading") {

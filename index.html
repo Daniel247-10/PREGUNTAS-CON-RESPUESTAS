@@ -40,5 +40,49 @@
         <p>El banco de preguntas es una guía para identificar los temas más importantes, pero el verdadero aprendizaje surge de comprender cada contenido en su totalidad. Antes de memorizar las respuestas, comprenda las ideas principales, relacione los conceptos y analice el contexto. Solo así logrará un aprendizaje sólido.</p>
     </div>
 
+    <script>
+        // Verificar estado de cuestionarios completados y marcar botones
+        (function() {
+            const quizzes = [
+                { id: 'Neurociencia1', btnClass: 'btn-neurociencia' },
+                { id: 'Neurociencia2', btnClass: 'btn-neurociencia' },
+                { id: 'Estilos_Aprendizaje', btnClass: 'btn-estilos' },
+                { id: 'Estilos_Aprendizaje2', btnClass: 'btn-estilos' },
+                { id: 'Estilos_Aprendizaje3', btnClass: 'btn-estilos' },
+                { id: 'Innovación_UNESCO', btnClass: 'btn-innovacion' },
+                { id: 'Innovación_UNESCO2', btnClass: 'btn-innovacion' },
+                { id: 'diseño_innovacion', btnClass: 'btn-diseño' },
+                { id: 'diseño_innovacion2', btnClass: 'btn-diseño' },
+                { id: 'diseño_innovacion3', btnClass: 'btn-diseño' },
+                { id: 'diseño_innovacion4', btnClass: 'btn-diseño' },
+                { id: 'diseño_innovacion5', btnClass: 'btn-diseño' },
+                { id: 'diseño_innovacion6', btnClass: 'btn-diseño' }
+            ];
+
+            function marcarCompletados() {
+                quizzes.forEach(function(quiz) {
+                    try {
+                        const completado = localStorage.getItem("quizCompletado_" + quiz.id) === "1";
+                        if (completado) {
+                            // Buscar el enlace correspondiente
+                            const enlaces = document.querySelectorAll('a[href="' + quiz.id + '.html"]');
+                            enlaces.forEach(function(enlace) {
+                                enlace.textContent = "COMPLETADO";
+                                enlace.classList.add('completado');
+                            });
+                        }
+                    } catch (e) {}
+                });
+            }
+
+            // Ejecutar cuando el DOM esté listo
+            if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", marcarCompletados);
+            } else {
+                marcarCompletados();
+            }
+        })();
+    </script>
+
 </body>
 </html>
