@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Preguntas - DISEÑO (BLOQUE 6)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN</h1>
+        <div class="subtitle">Examen de Ascenso 2026 - BLOQUE 6</div>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" class="back-link">&larr; Volver al Inicio</a>
+    </div>
+
+    <script>
+        window.quizData = [
+    {
+        "q": "600. Cuando Gimeno Sacristán afirma que los objetivos educativos establecidos por la normativa son «excesivamente polisémicos», ¿cuál es la consecuencia pedagógica más problemática que esta característica genera en la práctica escolar?",
+        "options": [
+            "a) Que los estudiantes no logran entender qué se espera de ellos en los exámenes estatales.",
+            "b) La consecuencia es que un profesor conservador podría considerar que lo que ya hace satisface estos objetivos, ya que la ley no explicita cómo desarrollarlos.",
+            "c) Que el Ministerio de Educación debe cambiar los objetivos cada trimestre para evitar confusiones."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 70. La ambigüedad de los fines permite que las prácticas tradicionales se justifiquen bajo nuevos términos."
+    },
+    {
+        "q": "611. Según Perrenoud, cuando se hace explícito lo que permanecía oculto en el currículum, ¿qué efecto produce esa revelación?",
+        "options": [
+            "a) No lleva consigo su desaparición, sino el debate, y en ocasiones polémica violenta, sobre su legitimidad y su posible significación.",
+            "b) La eliminación automática de las rutinas burocráticas del centro escolar.",
+            "c) Un aumento inmediato en el rendimiento académico de los alumnos con bajo nivel."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 99. La visibilidad de lo arbitrario genera cuestionamientos sobre los objetivos reales de la escuela."
+    },
+    {
+        "q": "655. La pretendida neutralidad del conocimiento escolar resulta precisamente en:",
+        "options": [
+            "a) Un aprendizaje más rápido y eficiente de las ciencias exactas.",
+            "b) La total desaparición de los conflictos políticos dentro de las aulas.",
+            "c) En una de las más notables características del conocimiento escolar: su asepsia."
+        ],
+        "correct": 2,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 40. La asepsia oculta las controversias y tensiones culturales que el currículum debería reflejar."
+    },
+    {
+        "q": "675. ¿Qué papel atribuye «Diseñar el currículum» a los proyectos del centro respecto del desarrollo profesional docente?",
+        "options": [
+            "a) Son un marco idóneo donde se plantean y desarrollan propuestas de innovación y mejora, y también el desarrollo profesional de los docentes.",
+            "b) Son herramientas para que el director pueda sancionar a los maestros que no innovan.",
+            "c) Sirven para que los docentes ganen un salario adicional por realizar tareas administrativas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 16. El proyecto de centro articula la formación del profesorado con la mejora de la calidad educativa."
+    },
+    {
+        "q": "678. ¿Por qué se ha producido una depauperación del libro de texto como objeto cultural?",
+        "options": [
+            "a) Porque el libro de texto se ha convertido en el instrumento que realiza las funciones de transmisión de información de forma monopolista.",
+            "b) Debido a que las editoriales utilizan papel de baja calidad para reducir costos de producción.",
+            "c) Porque los autores ya no son especialistas en sus materias y cometen errores técnicos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, páginas 113-114. El monopolio reduce las posibilidades de otras lecturas y empobrece la cultura escolar."
+    },
+    {
+        "q": "680. ¿Por qué Feito califica a la pedagogía transmisiva como un ejemplo de esfuerzo inútil?",
+        "options": [
+            "a) Porque los maestros se cansan demasiado hablando durante toda la jornada escolar.",
+            "b) Debido a que requiere una inversión económica muy alta en material de escritorio.",
+            "c) Porque sirve para un aprendizaje a corto plazo que permite sortear un examen, pero no permite adquirir una visión más amplia sobre el mundo."
+        ],
+        "correct": 2,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, páginas 74-75. El método memorístico no genera una incorporación real de esquemas interpretativos."
+    },
+    {
+        "q": "681. ¿Por qué la cultura que proporciona la escuela podría considerarse bastante pobre en referencia al libro de texto?",
+        "options": [
+            "a) Porque los libros de texto son gratuitos y el Estado no tiene fondos para actualizarlos.",
+            "b) Porque el libro de texto es el tipo de libro dominante y el que básicamente provee de textos a la enseñanza, limitando la circulación de información.",
+            "c) Debido a que los estudiantes pierden los libros y se quedan sin ninguna fuente de información."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 114. La dependencia del manual escolar empobrece la experiencia intelectual del alumnado."
+    },
+    {
+        "q": "683. ¿Por qué razón Feito considera que la introducción del aprendizaje por competencias representa una ocasión de oro para replantearse el sentido del quehacer educativo?",
+        "options": [
+            "a) Porque permite replantear qué cabe esperar de una persona escolarizada y qué es lo imprescindible para desenvolverse en la vida.",
+            "b) Para obligar a los docentes a realizar nuevos cursos de posgrado financiados por ellos mismos.",
+            "c) Debido a que el aprendizaje por competencias es mucho más fácil de evaluar mediante computadoras."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 84. Las competencias conectan el saber con la utilidad social y personal real."
+    },
+    {
+        "q": "690. Según Gimeno Sacristán, en el capítulo «Grandeza y miseria del libro de texto», ¿por qué el libro de texto es reconocible a simple vista?",
+        "options": [
+            "a) Porque su apariencia delata su contenido y a él se asocian las connotaciones derivadas de las experiencias escolares (estudio, ejercicios).",
+            "b) Debido a que todos tienen el mismo tamaño y peso por ley internacional.",
+            "c) Porque siempre tienen la foto del autor en la portada principal."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 114. El formato del libro de texto está intrínsecamente ligado a la tarea académica reglada."
+    },
+    {
+        "q": "694. Según el texto «El significado del currículum», ¿por qué el sentido para quien educa y el significado construido por quien es educado pertenecen a órdenes distintos?",
+        "options": [
+            "a) Porque una cosa es la intención de quienes quieren reproducir logros y otra son los efectos provocados (elaboraciones subjetivas) en los receptores.",
+            "b) Debido a que los maestros son adultos y los alumnos son menores de edad.",
+            "c) Porque el maestro usa el currículum formal y el alumno usa el currículum oculto únicamente."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 36. La enseñanza no equivale automáticamente al aprendizaje; los órdenes de realidad difieren."
+    },
+    {
+        "q": "695. ¿Por qué es insuficiente perfeccionar el texto curricular para alcanzar los resultados educativos esperados?",
+        "options": [
+            "a) Porque los textos curriculares siempre están escritos en un lenguaje muy técnico para los padres.",
+            "b) Porque existe una separación entre la prescripción de contenidos en el texto y su organización pedagógica para provocar la experiencia de aprendizaje.",
+            "c) Debido a que los libros de texto son demasiado caros para la mayoría de la población."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 38-39. Corresponde al docente y a los materiales mediar el plan oficial en la práctica."
+    },
+    {
+        "q": "698. ¿Por qué se habla del libro de texto como un monopolio en el ámbito escolar?",
+        "options": [
+            "a) Porque es el instrumento que realiza las funciones de transmisión de información de forma monopolista, reduciendo drásticamente otras formas de lectura.",
+            "b) Debido a que solo una empresa en todo el mundo tiene permiso para imprimirlos.",
+            "c) Porque el director del centro prohíbe el uso de cualquier otro papel dentro del aula."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 113. El dominio espacial y temporal del manual escolar asfixia la diversidad de fuentes."
+    },
+    {
+        "q": "700. ¿Por qué Perrenoud afirma que el interés inicial de los alumnos ante una actividad nueva tiende a desvanecerse en el transcurso de la escolaridad?",
+        "options": [
+            "a) Porque en la escuela tiene el secreto de la repetición y del ejercicio.",
+            "b) Debido a que los alumnos crecen y sus cerebros ya no pueden sentir curiosidad.",
+            "c) Porque el aire acondicionado en las aulas provoca somnolencia en los estudiantes."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 110-111. La naturaleza rutinaria de las tareas fragmentadas agota la motivación intrínseca."
+    },
+    {
+        "q": "710. ¿Por qué Sacristán señala que existe una incapacidad de la escuela por sí sola para cumplir la promesa de la modernidad ilustradora?",
+        "options": [
+            "a) Porque no puede resolver las contradicciones entre sus funciones y porque está condicionada por factores sociales y culturales externos.",
+            "b) Debido a que los maestros de hoy ya no tienen la inteligencia de los antiguos griegos.",
+            "c) Porque no hay suficiente presupuesto para comprar libros de texto para todos los niños."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 45-46. Se le piden objetivos contradictorios sin considerar las desigualdades de base."
+    },
+    {
+        "q": "716. Según Sacristán, la cultura escolar se convierte en campo de disputas por una razón estructural más profunda. ¿Cuál es?",
+        "options": [
+            "a) Porque los profesores y los sindicatos siempre quieren ganar más dinero.",
+            "b) La razón es que el currículum es un campo de batalla que refleja otras luchas: corporativas, políticas, económicas, religiosas, identitarias.",
+            "c) Debido a que cada país quiere imponer su lengua sobre los países vecinos."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 41. El currículum decide el reparto y acceso a los bienes culturales hegemónicos."
+    },
+    {
+        "q": "717. ¿Por qué un estudiante de 10 años que no sabe leer ni escribir no puede desempeñar adecuadamente su papel en la organización escolar, según Perrenoud?",
+        "options": [
+            "a) Porque será sancionado físicamente por el reglamento de faltas y sanciones.",
+            "b) Porque no podrá llevar a cabo ni la cuarta parte del trabajo que se le pida, al no poder comprender lo que de él se espera.",
+            "c) Debido a que sus compañeros se burlarán de él y decidirá abandonar el centro."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 105. Leer y escribir son condiciones de participación para proseguir la escolaridad."
+    },
+    {
+        "q": "719. Gimeno Sacristán califica como «la más espinosa cuestión» la definición de los contenidos de cada materia. ¿Por qué razón esta decisión resulta tan conflictiva?",
+        "options": [
+            "a) Porque una vez decididas las materias, queda reflexionar sobre cuáles contenidos incluirlos (ej. matemáticas escolares vs ciencia pura).",
+            "b) Debido a que no hay suficiente espacio en los libros de texto para escribir todos los temas.",
+            "c) Porque los padres de familia quieren que se enseñen únicamente contenidos religiosos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 71. La selección de contenidos es arbitraria y responde a presiones de grupos profesional-académicos."
+    },
+    {
+        "q": "721. ¿Por qué Perrenoud afirma que revelar el currículum oculto no provoca su desaparición?",
+        "options": [
+            "a) Porque la manifestación clara del mismo llevará consigo el debate y polémica sobre su legitimidad y significación.",
+            "b) Debido a que el currículum oculto es un fenómeno físico imposible de eliminar de la materia.",
+            "c) Porque los maestros seguirán ocultando sus planes de clase por miedo a ser despedidos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 99. La visibilidad permite la controversia política, no la erradicación técnica inmediata."
+    },
+    {
+        "q": "722. ¿Por qué la escuela favorece el orden y la aplicación por encima del espíritu crítico y la creatividad?",
+        "options": [
+            "a) Porque para la mayoría de los docentes es vital conseguir de sus alumnos, a corto plazo, orden y aplicación en su trabajo escolar.",
+            "b) Debido a que la creatividad está prohibida por la Constitución Nacional.",
+            "c) Porque los alumnos creativos siempre son los que tienen peores notas en matemáticas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 107. La escuela se acomoda mejor a los alumnos dóciles que facilitan la gestión del aula."
+    },
+    {
+        "q": "725. ¿Por qué Perrenoud sostiene que aprender a leer y escribir no puede reducirse a un objetivo de la enseñanza primaria?",
+        "options": [
+            "a) Porque es un requisito legal para poder votar en las elecciones nacionales.",
+            "b) Debido a que los adultos también necesitan aprender a leer de nuevo en la vejez.",
+            "c) Porque aprender a leer y escribir son condiciones de participación indispensables para proseguir la escolaridad.",
+        ],
+        "correct": 2,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 105. Son competencias de base sin las cuales el 'oficio de alumno' se bloquea."
+    },
+    {
+        "q": "729. ¿Por qué el aprendizaje de «vivir en un ambiente superpoblado» constituye, para Perrenoud, un ejemplo paradigmático del currículum oculto?",
+        "options": [
+            "a) Porque es un aprendizaje regular sin estar en objetivos oficiales, y además los alumnos no son conscientes de este aspecto de su hábito.",
+            "b) Debido a que la escuela enseña a los niños a usar el transporte público masivo.",
+            "c) Porque sirve para que los alumnos aprendan a pelear por un espacio físico en el aula."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 101. La tolerancia a la promiscuidad con desconocidos es una interiorización de la vida institucional."
+    },
+    {
+        "q": "731. Según Gimeno Sacristán, ¿por qué se afirma que el libro de texto es el último reductor de la experiencia en las aulas?",
+        "options": [
+            "a) Porque representa un último paso en el proceso de especialización pedagógica de la transmisión de los saberes.",
+            "b) Debido a que reduce el tamaño de las letras para que quepa más información.",
+            "c) Porque es el único objeto que sobrevive a los incendios escolares."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 115. El manual escolar es el filtro final de la cultura digna de ser aprendida."
+    },
+    {
+        "q": "735. Según Perrenoud, ¿cuál es la razón fundamental por la que el trabajo escolar difiere de los demás trabajos?",
+        "options": [
+            "a) Porque el trabajo escolar es un trabajo no retribuido, impuesto, fragmentado y repetitivo.",
+            "b) Debido a que los estudiantes no tienen que pagar impuestos por estudiar.",
+            "c) Porque los maestros son los únicos trabajadores que tienen vacaciones de tres meses."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 110-112. Carece de utilidad inmediata visible y su fin es la consolidación del aprendizaje."
+    },
+    {
+        "q": "737. Según Philippe Perrenoud, ¿por qué la escolarización no es condición necesaria para la formación del sentido común?",
+        "options": [
+            "a) Porque el sentido común es difuso y está contenido en la menor práctica, en la más menuda interacción de la organización social.",
+            "b) Debido a que el sentido común se hereda únicamente a través de la genética de los padres.",
+            "c) Porque el sentido común solo se enseña en las facultades de derecho y medicina."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 103. Un niño sin escuela pensaría de manera similar al compartir los esquemas de su sociedad."
+    },
+    {
+        "q": "739. ¿Por qué el trabajo escolar se aproxima, según el texto, a las tareas profesionales realizadas por motivos puramente lucrativos?",
+        "options": [
+            "a) Porque se realiza buscando la remuneración de la aprobación de los adultos y el éxito escolar, a menudo sin interés intrínseco.",
+            "b) Debido a que los estudiantes que tienen mejores notas reciben un sueldo mensual del Estado.",
+            "c) Porque los maestros enseñan únicamente a aquellos alumnos que pueden pagar una cuota extra."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 110. Se soporta la tarea para asegurar ventajas o evitar problemas institucionales."
+    }
+];
+    </script>
+    <script src="codes.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>

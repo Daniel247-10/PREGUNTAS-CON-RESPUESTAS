@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Preguntas - DISEÑO (BLOQUE 3)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN</h1>
+        <div class="subtitle">Examen de Ascenso 2026 - BLOQUE 3</div>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" class="back-link">&larr; Volver al Inicio</a>
+    </div>
+
+    <script>
+        window.quizData = [
+    {
+        "q": "458. La afirmación de que de todas las codificaciones posibles la escritura se convirtió en la dominante con la escolaridad, ¿qué presupone?",
+        "options": [
+            "a) Presupone que la escritura es la forma de codificación que se considera más importante y valiosa en el contexto escolar, por encima de otras formas como la imagen o la oralidad.",
+            "b) Que el cerebro humano solo es capaz de procesar información compleja mediante signos alfabéticos.",
+            "c) Que las imágenes han sido totalmente erradicadas de los materiales didácticos por ser distractores."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 117. Refleja la hegemonía histórica del texto escrito en la cultura escolar alfabetizadora."
+    },
+    {
+        "q": "460. ¿Qué implica, en «El currículum real y el trabajo escolar», que la escuela sea más partidaria del orden y el esfuerzo que del espíritu crítico o la creatividad?",
+        "options": [
+            "a) Que el Estado prohíbe explícitamente el uso de la creatividad en los exámenes oficiales.",
+            "b) Implica que la escuela puede pasar sin los aprendizajes del espíritu crítico o la creatividad, acomodándose muy bien a los alumnos dóciles y desprovistos de imaginación.",
+            "c) Que los docentes no tienen tiempo físico para evaluar nada que no sea el comportamiento disciplinado."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 107. Perrenoud señala que, para muchos docentes, es vital conseguir orden y aplicación a corto plazo."
+    },
+    {
+        "q": "461. ¿Qué revela, según Perrenoud, el hecho de que algunos maestros administren pruebas con todas las características de la evaluación formal pero sin asignar nota?",
+        "options": [
+            "a) Revela que la evaluación formal corresponde a una parte del trabajo escolar, aunque éste no se justifique siempre por la perspectiva de tener que superar una prueba.",
+            "b) Una falta de autoridad del docente que no se atreve a calificar a sus estudiantes.",
+            "c) Que el sistema educativo planea eliminar las calificaciones numéricas en el futuro cercano."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 92. Son ejercicios de transición que integran la evaluación como parte de la rutina de trabajo."
+    },
+    {
+        "q": "463. ¿Qué consecuencia tiene, según Perrenoud, el hecho de que los maestros dispongan de distintos hábitos y esquemas generadores de contenidos aunque hayan recibido la misma formación?",
+        "options": [
+            "a) Que las leyes educativas pierden toda su validez al ser interpretadas de forma anárquica.",
+            "b) Que todos los alumnos terminan aprendiendo lo mismo gracias a la diversidad de enfoques.",
+            "c) Que los maestros, encargados de aplicar el mismo currículum formal, no impartan, de hecho, la misma enseñanza, ni propongan el mismo currículum real."
+        ],
+        "correct": 2,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 93. El hábito profesional individual hace que cada docente cree o recree la cultura escolar a diario."
+    },
+    {
+        "q": "464. La intermediación cultural didáctica produce resultados muy dispares en la escolaridad. ¿Qué condición distingue los casos en que logra preservar la calidad del conocimiento de aquellos en que lo deforma?",
+        "options": [
+            "a) El uso obligatorio y exclusivo de recursos digitales multimedia de alta calidad.",
+            "b) La calidad del contenido hecho realidad es el resultado de un proceso de juego de perspectivas entre la calidad cultural y pedagógica del profesorado y la de los textos.",
+            "c) El número de horas que el supervisor dedica a vigilar el aula cada semana."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 32. Los resultados dependen de la interacción entre el saber del docente y los materiales didácticos."
+    },
+    {
+        "q": "465. ¿Qué implica, en «El currículum real y el trabajo escolar», que la escolarización no sea condición necesaria para la formación del sentido común?",
+        "options": [
+            "a) Implica que el sentido común es difuso y está contenido en la menor práctica, la menor interacción, el más menudo objeto de la organización social.",
+            "b) Que la escuela debería dejar de intentar enseñar valores porque estos se aprenden en la calle.",
+            "c) Que el cerebro humano nace con un sentido común preprogramado genéticamente que no se puede alterar."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 103. Un niño sin escuela pensaría de forma similar al compartir los esquemas de su sociedad."
+    },
+    {
+        "q": "467. ¿Qué crítica implícita formula Feito al señalar que cuando se recomienda la lectura de libros en secundaria estos son casi siempre de literatura?",
+        "options": [
+            "a) Critica que se descuida la lectura de libros de historia, de química o de matemáticas, limitando la formación en otras áreas.",
+            "b) Que los libros de literatura son demasiado largos para los adolescentes actuales.",
+            "c) Que los profesores de matemáticas no saben leer textos científicos complejos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 77. Feito denuncia que el academicismo limita el uso de la biblioteca a solo una materia."
+    },
+    {
+        "q": "468. ¿Qué argumento de Sacristán relativiza las críticas más rotundas sobre el libro de texto?",
+        "options": [
+            "a) Que los libros de texto son la única forma de asegurar que todos los niños piensen igual.",
+            "b) Que son mucho más baratos que las computadoras portátiles para el Estado.",
+            "c) Sacristán se pregunta qué sería de la docencia si los profesores no contaran con este «hermano» y compañero insustituible."
+        ],
+        "correct": 2,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, páginas 113-114. Reconoce su valor práctico como instrumento capital de información."
+    },
+    {
+        "q": "469. ¿Qué condición establece «El currículum real y el trabajo escolar» para que pueda hablarse de currículum oculto en sentido estricto?",
+        "options": [
+            "a) Se refiere a las condiciones y rutinas de la vida escolar que originan regularmente aprendizajes ignotos, ajenos a los que la escuela declara querer favorecer.",
+            "b) Que el docente esconda intencionalmente sus planes de clase para que nadie los vea.",
+            "c) Se limita exclusivamente a los contenidos de religión que se enseñan fuera de horario."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 101. Define el currículum oculto por la inconsciencia de sus esquemas y resultados."
+    },
+    {
+        "q": "470. Un funcionario defiende el currículum básico argumentando que genera cohesión social. Según el texto «Diseñar el currículum», ¿qué objeción formula Apple a este argumento?",
+        "options": [
+            "a) Que el currículum básico es demasiado fácil para los niños inteligentes.",
+            "b) Apple cuestiona la supuesta virtualidad de crear cohesión social dadas las diferencias culturales, económicas y sociales de las que parten los alumnos.",
+            "c) Que imprimir tantos libros básicos daña el medio ambiente de forma irreversible."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 14. Apple lo ve como una imposición neoconservadora que ignora la desigualdad real."
+    },
+    {
+        "q": "471. ¿Qué revelan en conjunto las nuevas líneas de trabajo en torno al currículum que indagan el cruce de dimensiones, conflictos y realidades?",
+        "options": [
+            "a) Revelan que el currículum es un campo importante para la investigación, donde se manifiestan conflictos culturales, políticos y sociales.",
+            "b) Que ya no es necesario estudiar pedagogía porque todo está en Internet.",
+            "c) Que el currículum es una ciencia exacta como la física y no admite discusiones."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 46. El estudio del currículum exige enfoques holísticos e interdisciplinares."
+    },
+    {
+        "q": "472. Cuando Perrenoud cuestiona la oposición frontal entre currículum manifiesto y oculto, ¿qué implicación tiene eso para comprender los aprendizajes escolares?",
+        "options": [
+            "a) Que hay que despedir a los maestros que no sigan el currículum manifiesto.",
+            "b) Implica que debemos tomar en consideración una gradación continua en el seno del currículum real, yendo desde lo más patente a lo más oculto.",
+            "c) Que el currículum oculto no existe y es un invento de los sociólogos."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 99. Los aprendizajes se sitúan en un espectro de visibilidad y conciencia."
+    },
+    {
+        "q": "473. ¿Qué implica, según Perrenoud, la afirmación de que los maestros deben tanto a su escolaridad general como a su formación pedagógica?",
+        "options": [
+            "a) Que los maestros deben pasar más años en la universidad antes de ir a las aulas.",
+            "b) Implica que el docente moviliza lo que sabe para dar forma y sustancia al currículum real.",
+            "c) Que la formación pedagógica es inútil si el maestro no tiene un buen salario."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 93. La cultura general del docente es su fuente para ejemplos, ejercicios y explicaciones."
+    },
+    {
+        "q": "474. ¿Qué implica, según el texto «El currículum real y el trabajo escolar», que la excelencia escolar se identifique en la práctica con el ejercicio cualificado del oficio de alumno?",
+        "options": [
+            "a) Implica que la evaluación informal consiste en asegurar que el alumno aprenda y desempeñe su cometido de manera adecuada.",
+            "b) Que los alumnos deben ser tratados como obreros de una fábrica de conocimientos.",
+            "c) Que el único objetivo de la escuela es que los niños aprendan a trabajar en silencio absoluto."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 107. La excelencia se asocia muchas veces a la conformidad con las rutinas burocráticas."
+    },
+    {
+        "q": "476. ¿Qué implica asumir el principio de sospecha epistémica en el pensamiento pedagógico?",
+        "options": [
+            "a) Que no debemos creer nada de lo que digan los libros de texto.",
+            "b) Implica que lo que la realidad nos propone como evidencia es solo la parte visible del iceberg; la enseñanza no equivale automáticamente al aprendizaje.",
+            "c) Que los docentes deben ser vigilados por cámaras porque siempre intentan engañar al sistema."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 38. Invita a reconocer que las intenciones no siempre coinciden con las prácticas reales."
+    },
+    {
+        "q": "481. ¿Qué tensión revela la coexistencia de pruebas externas (PISA) que evalúan competencias y evaluaciones internas que privilegian lo memorístico?",
+        "options": [
+            "a) Revela la tensión entre dos concepciones de la educación: una que valora la aplicación práctica y otra que valora la acumulación de datos.",
+            "b) Que el Ministerio de Educación odia las pruebas internacionales por ser extranjeras.",
+            "c) Que los alumnos españoles son más inteligentes pero los exámenes internos son más fáciles."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, páginas 80-81. El desajuste penaliza al alumnado que es evaluado con criterios distintos a los que entrena."
+    },
+    {
+        "q": "485. Entre las dimensiones estructurantes del currículum figuran las opciones epistémicas. ¿Qué consecuencia tiene su carácter estructurante sobre la práctica?",
+        "options": [
+            "a) Determinan cómo se concibe el conocimiento en la escuela, si como verdades absolutas o construcciones históricas, afectando la enseñanza y evaluación.",
+            "b) Obligan a los alumnos a comprar libros de diferentes editoriales cada año.",
+            "c) No tienen ninguna consecuencia, ya que la epistemología es solo para filósofos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 30-31. Las opciones sobre la naturaleza del conocimiento condicionan todo el dispositivo didáctico."
+    },
+    {
+        "q": "486. ¿Qué implica que la experiencia de otros solo pueda apropiarse de manera indirecta como fuente de aprendizaje?",
+        "options": [
+            "a) Que los niños nunca podrán aprender nada que no vean con sus propios ojos.",
+            "b) Implica que en la escuela se recurre a las fuentes codificadas del saber (escritura, imagen), única forma de acceder a lo que otros pensaron.",
+            "c) Que los abuelos no deberían ser invitados a las escuelas porque su saber no está en los libros."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 116. Esta limitación de la experiencia directa justifica la existencia de la escolaridad."
+    },
+    {
+        "q": "491. La regulación curricular construye un estándar que trasciende la organización de contenidos. ¿Qué implica estructuralmente ese estándar?",
+        "options": [
+            "a) Es el referente respecto del cual se juzgará el éxito y el fracaso, lo normal y lo anormal, y quiénes cumplen con la institución.",
+            "b) Es una medida de longitud que deben usar los arquitectos escolares.",
+            "c) Un sistema de premios económicos para los centros con mejores notas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 28. El currículum define el criterio de 'normalidad' escolar."
+    },
+    {
+        "q": "492. ¿Qué tensión revela el texto cuando señala que las preguntas relevantes para el alumnado son las que la escuela no está organizada para responder?",
+        "options": [
+            "a) Revela la tensión entre el currículum oficial (segmentado) y los intereses reales e interdisciplinares de los estudiantes.",
+            "b) Que los alumnos de hoy en día solo se interesan por cosas sin importancia.",
+            "c) Que los profesores no tienen la preparación científica para responder dudas sobre el mundo actual."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 76. La estructura disciplinar impide abordar temas globales como la desigualdad o las guerras."
+    },
+    {
+        "q": "493. ¿Qué revela el hecho de que en la evaluación formal se repitan tareas que constituyen «el pan nuestro de cada día» del escolar?",
+        "options": [
+            "a) Revela que la evaluación formal invita al alumno a rehacer, con ligeros retoques, lo que ya ha hecho muchas veces en su trabajo regular.",
+            "b) Una falta de creatividad del docente al no inventar ejercicios nuevos para el examen.",
+            "c) Que los libros de texto tienen errores de impresión y repiten las páginas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 92. La evaluación se fundamenta en el currículum real y la praxis cotidiana."
+    }
+];
+    </script>
+    <script src="codes.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>

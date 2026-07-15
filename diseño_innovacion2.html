@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN (PARTE 2)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN</h1>
+        <div class="subtitle">Examen de Ascenso 2026 - SEGUNDO BLOQUE</div>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" class="back-link">&larr; Volver al Inicio</a>
+    </div>
+
+    <script>
+        window.quizData = [
+    {
+        "q": "312. Perrenoud afirma que el volumen de trabajo efectivamente realizado en el aula es, en parte, independiente de la voluntad del maestro. ¿Qué consecuencia tiene este fenómeno sobre la relación entre el currículum formal y el currículum real?",
+        "options": [
+            "a) El maestro debe aligerar o enriquecer su programa según el ritmo de trabajo de sus alumnos, que influyen de forma indirecta sobre la parte del currículum formal que será 'abandonada' y la que será ampliada y profundizada.",
+            "b) El maestro debe ignorar el ritmo de los alumnos para cumplir obligatoriamente con el 100% del programa oficial.",
+            "c) La voluntad del maestro es el único factor que determina qué contenidos se enseñan, independientemente del contexto."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 96. El volumen de trabajo es independiente de la voluntad docente porque depende de la respuesta del grupo."
+    },
+    {
+        "q": "318. La improvisación que el maestro despliega ante situaciones imprevistas en el aula se distingue de una improvisación libre porque:",
+        "options": [
+            "a) Es una improvisación regulada, en la que el maestro reacciona en función de su hábito profesional, y no según un plan o regla explícitos.",
+            "b) No tiene ninguna base pedagógica y responde solo al azar del momento.",
+            "c) Está escrita palabra por palabra en el manual del profesor de la editorial."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 96. Cada maestro dispone de un sistema de intervención basado en su hábito profesional."
+    },
+    {
+        "q": "332. Los modelos educativos actuales demandan un proceso enseñanza-aprendizaje más activo y dinámico, en el que sus protagonistas deben:",
+        "options": [
+            "a) Los estudiantes deben ser protagonistas de su aprendizaje, y los docentes deben ser facilitadores que ayuden a construir conocimiento.",
+            "b) El docente debe ser el único emisor y el alumno un receptor pasivo de información.",
+            "c) Las máquinas deben reemplazar totalmente la interacción humana en el aula."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 68. El aprendizaje debe estar conectado con el desarrollo personal y la creatividad."
+    },
+    {
+        "q": "334. ¿Qué rasgo diferencia a las disciplinas escolares del conocimiento científico del que provienen, según Linuesa?",
+        "options": [
+            "a) No son simples adaptaciones del conocimiento científico; adquieren formas peculiares y son algo más, integran discursos, contenidos y prácticas.",
+            "b) Son copias exactas y reducidas de lo que se enseña en las facultades de ciencias.",
+            "c) No tienen ninguna relación con el conocimiento científico y son inventos puramente escolares."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 20. Las disciplinas se transforman por los usos de las instituciones escolares."
+    },
+    {
+        "q": "348. En «El sentido del currículum en la enseñanza obligatoria», ¿qué función cumple la cita de Ortega sobre el esfuerzo inútil y la melancolía?",
+        "options": [
+            "a) Se utiliza para criticar el esfuerzo inútil que propone la escuela, como copiar de una enciclopedia, que conduce a la melancolía.",
+            "b) Para motivar a los estudiantes a esforzarse más en las tareas repetitivas.",
+            "c) Para justificar la necesidad de exámenes memorísticos más difíciles."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 77. Se contrapone al aprendizaje por competencias y la resolución de problemas reales."
+    },
+    {
+        "q": "354. Respecto a la Innovación Educativa, ¿cómo contribuye la política educativa al impulso del cambio y al avance hacia la calidad de la educación?",
+        "options": [
+            "a) Creando condiciones y proporcionando medios, pero no supliendo las funciones de los intérpretes (docentes).",
+            "b) Imponiendo modelos únicos y rígidos que todos deben seguir sin variaciones.",
+            "c) Eliminando la autonomía de los centros para centralizar todas las decisiones."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 39. La administración debe facilitar, no anular la interpretación docente."
+    },
+    {
+        "q": "367. La incorporación de criterios de eficiencia en la escolarización introdujo unidades de tiempo intermedias entre la clase y la escolaridad total. ¿Qué consecuencia estructural tuvo esto sobre la práctica educativa?",
+        "options": [
+            "a) La creación del curso o grado, que estableció la regulación del tiempo global en una sucesión de tramos ordenados como una escalera ascendente.",
+            "b) La eliminación de los horarios para permitir que cada alumno aprenda a su propio ritmo sin límites.",
+            "c) El aumento de las vacaciones escolares para reducir el cansancio docente."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 27 y Cap. III, p. 59. La graduación facilita el orden pero regula un ritmo desigual."
+    },
+    {
+        "q": "376. Según María Clemente Linuesa, ¿qué papel cumplen las actividades en el ámbito del aula, más allá de su función como generadoras de aprendizaje?",
+        "options": [
+            "a) Conforman la vida social del aula y diseñan la práctica en un doble sentido: aprendizaje y vida social.",
+            "b) Sirven exclusivamente para calificar al alumno al final del trimestre.",
+            "c) Son herramientas para mantener el silencio absoluto y el control disciplinario."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, páginas 21-22. Articulan la propia práctica y los esquemas prácticos del profesor."
+    },
+    {
+        "q": "385. En el texto de Gimeno Sacristán sobre educación obligatoria, la operación de simplificación mediante categorías o tipologías para comprender la variedad humana cumple, en primer término, una función de:",
+        "options": [
+            "a) Facilita el trato con los demás y acomoda las respuestas hacia los otros según la categoría asignada.",
+            "b) Eliminar por completo las diferencias entre los estudiantes.",
+            "c) Aumentar la burocracia administrativa de los centros educativos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo III, página 50. Permite anticipar comportamientos de acuerdo a etiquetas como 'inteligente' o 'torpe'."
+    },
+    {
+        "q": "389. Aprender mediante proyectos, desde la perspectiva didáctica planteada, pretende colocar a los estudiantes en situaciones que los conduzcan a:",
+        "options": [
+            "a) Integrar en una problemática concreta destrezas y contenidos de diferentes áreas curriculares.",
+            "b) Memorizar datos aislados de diferentes materias sin conexión entre ellos.",
+            "c) Realizar dibujos artísticos sin relación con el currículo oficial."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 68. Desarrolla habilidades de investigación y resolución de problemas."
+    },
+    {
+        "q": "423. En 'Diseño, desarrollo e innovación del currículum', ¿qué autor lo analiza prioritariamente desde la sociología de la experiencia escolar y las desigualdades que reproduce?",
+        "options": [
+            "a) Philippe Perrenoud.",
+            "b) José Gimeno Sacristán.",
+            "c) María Clemente Linuesa."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V. Perrenoud examina cómo la escuela produce desigualdades a través del currículum oculto."
+    },
+    {
+        "q": "426. ¿Cuál de los siguientes enunciados ilustra mejor que la conciencia de los efectos de socialización escolar es más clara que la de los mecanismos que los producen?",
+        "options": [
+            "a) Las personas que acusan a la escuela lo hacen globalmente, vituperando la laxitud o izquierdismo de los docentes sin indicar nada concreto.",
+            "b) Los padres que felicitan a los maestros por el uso de libros de texto específicos.",
+            "c) Los alumnos que saben exactamente qué neuronas se activan al memorizar una fecha."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 98. La crítica social a la escuela suele ser general y no basada en el análisis de procesos."
+    },
+    {
+        "q": "429. Según «El currículum real y el trabajo escolar», ¿qué ocurre con los aprendizajes producidos por el currículum oculto una vez concluida la escolaridad?",
+        "options": [
+            "a) Producen efectos más allá de la escolaridad, pertinentes para la integración social en su sentido más amplio.",
+            "b) Se olvidan inmediatamente al salir del edificio escolar.",
+            "c) Son reemplazados por la educación que brindan las empresas en el trabajo."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 104. El 'oficio de alumno' prepara para vivir y funcionar en otras organizaciones."
+    },
+    {
+        "q": "430. En 'Diseñar el currículum', ¿qué argumento esgrimía Kirk (1989) frente a quienes objetaban las limitaciones del currículum común?",
+        "options": [
+            "a) Que sus posibles limitaciones serían resueltas con respuestas de los profesores en el quehacer profesional.",
+            "b) Que el currículum común es perfecto y no tiene limitaciones de ningún tipo.",
+            "c) Que los alumnos con dificultades deberían ser retirados del sistema común."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, páginas 13-14. El currículum de mínimos deja márgenes de decisión a centros y profesores."
+    },
+    {
+        "q": "432. Una maestra planifica sus actividades de aula enfocándose exclusivamente en los contenidos. ¿Qué dimensión esencial de las actividades está omitiendo según Linuesa?",
+        "options": [
+            "a) Que las actividades conforman la vida social del aula y diseñan la práctica también en ese sentido.",
+            "b) La cantidad de tinta que gastarán los alumnos en sus cuadernos.",
+            "c) El costo económico de los materiales que deben comprar los padres."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 22. Las actividades mediatizan la idea que el alumno tiene de la escuela."
+    },
+    {
+        "q": "434. El conocimiento que circula en la escuela no equivale a la ciencia, la literatura o la historia en abstracto. ¿Qué proceso explica esa diferencia?",
+        "options": [
+            "a) La intermediación didáctica.",
+            "b) La ignorancia de los docentes.",
+            "c) El mandato directo del Ministerio de Economía."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 30. Los contenidos son modelados por los usos y contextos escolares."
+    },
+    {
+        "q": "435. ¿Cuál es una miseria señalada sobre el libro de texto?",
+        "options": [
+            "a) Es el último reductor de la experiencia en las aulas, limitando la lectura a un único formato.",
+            "b) Que son demasiado pesados para la mochila de los niños.",
+            "c) Que tienen demasiadas faltas de ortografía por errores de impresión."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, páginas 113-115. Provoca una depauperación cultural al monopolizar la información."
+    },
+    {
+        "q": "452. Sacristán plantea una condición necesaria para que cualquier propuesta cultural escolar produzca un cambio real en la intermediación didáctica. ¿Cuál es?",
+        "options": [
+            "a) Alterar los mecanismos que producen la intermediación cultural didáctica.",
+            "b) Comprar computadoras nuevas para todos los alumnos.",
+            "c) Cambiar el color de las paredes de las aulas cada año."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 32. Toda propuesta cultural será siempre mediatizada por esos mecanismos."
+    },
+    {
+        "q": "453. ¿Qué característica del aprendizaje del sentido común lo convierte, según Perrenoud, en el componente mejor escondido del currículum oculto?",
+        "options": [
+            "a) Que salta a la vista y se define por el desconocimiento de su arbitrariedad.",
+            "b) Que está escrito en una clave secreta que solo los directores conocen.",
+            "c) Que se enseña únicamente en las clases de filosofía de último año."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 103. Es la certidumbre de que nuestra forma de ver el mundo es la única posible."
+    },
+    {
+        "q": "457. Sacristán sitúa en los siglos XVI y XVII la consolidación de un dispositivo decisivo para la escolaridad tal como hoy la conocemos. ¿Qué es?",
+        "options": [
+            "a) El currículum como invención para estructurar la escolaridad y proporcionar coherencia vertical.",
+            "b) La invención de las vacaciones de verano de tres meses.",
+            "c) El uso de uniformes militares para los estudiantes de primaria."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 27. El currículum asocia contenidos, grados y edades para regular personas."
+    }
+];
+    </script>
+    <script src="codes.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>

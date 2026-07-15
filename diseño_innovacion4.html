@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Preguntas - DISEÑO (BLOQUE 4)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN</h1>
+        <div class="subtitle">Examen de Ascenso 2026 - BLOQUE 4</div>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" class="back-link">&larr; Volver al Inicio</a>
+    </div>
+
+    <script>
+        window.quizData = [
+    {
+        "q": "495. Según Gimeno Sacristán, ¿qué implica que el currículum sea una selección regulada de contenidos y no una transmisión neutral del conocimiento disponible?",
+        "options": [
+            "a) Implica que el currículum es una construcción social que refleja determinados valores e intereses, por lo que no es algo neutro ni universal.",
+            "b) Que el Ministerio de Educación ha cometido un error técnico al seleccionar los temas.",
+            "c) Que los contenidos deben ser los mismos en todos los países del mundo por ley natural."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 33. El currículum es un territorio controvertido y conflictivo donde se toman opciones de valor."
+    },
+    {
+        "q": "497. ¿Qué consecuencia encuentra Habermas en el papel del saber en la sociedad moderna respecto de la productividad?",
+        "options": [
+            "a) Que la ciencia se ha hecho ajena a la formación en la medida en que ha impregnado la praxis profesional, debiendo encontrar reflejo en la productividad económica.",
+            "b) Que los trabajadores ahora tienen más tiempo libre gracias al conocimiento científico.",
+            "c) Que el saber ya no es necesario para el desarrollo de las industrias modernas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 45. La orientación racional moderna está mediatizada por la visión utilitaria y tecnológica."
+    },
+    {
+        "q": "498. ¿Qué aspecto del criterio epistemológico resulta más relevante para la didáctica, según «Diseñar el currículum»?",
+        "options": [
+            "a) Cuestionarnos cómo debe presentarse una materia, si tratar sus aspectos metodológicos o presentar un resumen secuencial de avances científicos.",
+            "b) Determinar el costo económico de los laboratorios de ciencias.",
+            "c) Memorizar el nombre de todos los científicos que ganaron premios Nobel."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 19. El criterio se refiere al carácter de cada ciencia y a cómo mediar su complejidad para la escuela."
+    },
+    {
+        "q": "506. Sacristán advierte que los docentes no operan en el vacío ni desde la nada al intentar orientar su práctica. ¿Qué consecuencia tiene esto sobre su capacidad de acción pedagógica?",
+        "options": [
+            "a) Que los docentes están inmersos en contextos marcados por opciones cristalizadas en dimensiones estructurantes que prefiguran lo que parece 'normal'.",
+            "b) Que el docente tiene libertad absoluta para inventar su propio sistema educativo cada mañana.",
+            "c) Que no necesitan planificación porque la tradición hace todo el trabajo por ellos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 32. El habitus profesional y la organización institucional condicionan la percepción de la realidad."
+    },
+    {
+        "q": "508. ¿Qué visión sobre la cultura de la imagen se desprende del texto en relación con los libros de texto?",
+        "options": [
+            "a) La imagen es una llamada de atención para relajarse del arduo proceso de descodificar la escritura, ocupando espacio sin cuidar la interacción con el texto.",
+            "b) La imagen es el centro del aprendizaje y ha reemplazado totalmente a las palabras.",
+            "c) Los libros de texto modernos han logrado un equilibrio perfecto entre lo visual y lo escrito."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 118. Se analiza la metodología 'libresca' y el uso accesorio de la ilustración."
+    },
+    {
+        "q": "509. Perrenoud afirma que el currículum oculto produce efectos más allá de la escolaridad. ¿Qué implicación tiene esto para la comprensión del «oficio de alumno»?",
+        "options": [
+            "a) Significa que aprender el oficio de alumno prepara para vivir y funcionar en otras organizaciones (como trabajador, cliente o usuario).",
+            "b) Que el alumno se olvida de todo lo aprendido apenas recibe su título de bachiller.",
+            "c) Que el oficio de alumno solo sirve para aprobar exámenes y no tiene utilidad social real."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 104. El aprendizaje de la vida en grupos restringidos y burocráticos es trasladable al mundo adulto."
+    },
+    {
+        "q": "510. En «El currículum real y el trabajo escolar», ¿qué ocurre cuando el trabajo escolar se transforma en un conjunto de rutinas burocráticas?",
+        "options": [
+            "a) La excelencia escolar se identifica con el ejercicio cualificado del oficio de alumno, desligándose de las finalidades educativas reales.",
+            "b) Los estudiantes se vuelven más creativos al tener que romper la rutina.",
+            "c) El Ministerio de Educación decide cerrar los centros por falta de innovación."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 107. La evaluación informal se centra en asegurar que el alumno desempeñe su cometido rutinario."
+    },
+    {
+        "q": "511. ¿Qué consecuencia tiene para el alumno el carácter permanentemente visible de su trabajo en clase?",
+        "options": [
+            "a) El alumno está constantemente bajo la mirada del maestro, lo que puede dificultar su concentración, autonomía y tiempo de reflexión.",
+            "b) Favorece que el alumno trabaje más rápido y con mayor alegría al sentirse observado.",
+            "c) Permite que los padres de familia vigilen la clase desde sus casas por internet."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 112. El trabajo escolar es un producto cuya forma de producción no queda oculta."
+    },
+    {
+        "q": "512. Una escuela premia a los dóciles y valora bajo a los que cuestionan o son originales. Según Perrenoud, ¿qué tensión estructural ilustra esa situación?",
+        "options": [
+            "a) Ilustra la tensión entre excelencia y conformidad, donde la escuela prioriza el orden y el esfuerzo sobre el espíritu crítico.",
+            "b) Ilustra una falta de recursos económicos para contratar profesores de arte.",
+            "c) Refleja que los alumnos modernos han perdido el respeto a la autoridad por culpa de la televisión."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 107. Los docentes suelen buscar aplicación a corto plazo más que procesos de pensamiento complejo."
+    },
+    {
+        "q": "513. Si ciertos objetivos curriculares (equipo, TIC, crítica) no se logran por el uso exclusivo de clases magistrales, ¿qué se implica?",
+        "options": [
+            "a) Que los métodos pedagógicos son esenciales y no pueden dejarse al libre albedrío si se quiere alcanzar el currículum.",
+            "b) Que los objetivos estaban mal escritos desde el principio por los políticos.",
+            "c) Que el alumnado actual no tiene la inteligencia necesaria para esos retos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 74. El marco de los principios pedagógicos debe orientar la práctica para que los fines no sean solo 'deseos'."
+    },
+    {
+        "q": "514. ¿Qué implica que el trivium y el quadrivium pervivan hasta el currículo actual, según Feito Alonso?",
+        "options": [
+            "a) Implica la persistencia de una tradición curricular academicista que apenas ha cambiado desde la Antigüedad.",
+            "b) Que los antiguos romanos ya conocían el uso de las computadoras cuánticas.",
+            "c) Que es imposible inventar nuevas materias debido a leyes genéticas del cerebro."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 71. Los grupos profesional-académicos presionan para mantener la vigencia de estas áreas clásicas."
+    },
+    {
+        "q": "515. ¿Qué revela que se prefiera copiar de una enciclopedia en papel antes que usar Internet en la escuela convencional?",
+        "options": [
+            "a) Una concepción tradicional y desconfiada que teme el 'pegar y cortar' pero ignora que copiar a mano también es mecánico.",
+            "b) Que el papel tiene propiedades químicas que mejoran la memoria del estudiante.",
+            "c) Que el Estado quiere ahorrar energía eléctrica prohibiendo el uso de pantallas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 77. Se critica el 'esfuerzo inútil' que no conduce a la comprensión de lo que se copia."
+    },
+    {
+        "q": "516. ¿Qué tensión revela que los conocimientos científicos crezcan exponencialmente pero no se pueda prever cuáles serán imprescindibles?",
+        "options": [
+            "a) Revela la tensión entre la necesidad de seleccionar contenidos y la imposibilidad de sostener una concepción canónica fija del saber escolar.",
+            "b) Revela que los científicos mienten para obtener más presupuesto para sus investigaciones.",
+            "c) Que la escuela debería cerrarse hasta que los conocimientos dejen de cambiar."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 68. Cuestiona la arbitrariedad de la selección de contenidos frente a la provisionalidad del saber."
+    },
+    {
+        "q": "517. Gimeno Sacristán afirma que acceder a «todo lo escrito» es «la gran oportunidad». ¿Qué presupuesto subyace a la jerarquización sobre la oralidad?",
+        "options": [
+            "a) El presupuesto de que la escritura es la codificación más valiosa para el acceso al archivo de la experiencia humana acumulada.",
+            "b) Que las personas que solo hablan no tienen nada interesante que decir.",
+            "c) Que el oído es un sentido menos desarrollado que la vista en el ser humano moderno."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 116. La alfabetización da sentido a la escolaridad alfabetizadora."
+    },
+    {
+        "q": "520. Quienes denuncian la intermediación didáctica como degradación intelectual, ¿qué premisa cuestionada por el texto sostienen?",
+        "options": [
+            "a) Que la enseñanza consiste en enfrentar la mente inculta directamente con las ideas más elaboradas de las asignaturas sin mediación.",
+            "b) Que los profesores no tienen la inteligencia suficiente para entender la ciencia pura.",
+            "c) Que los niños nacen sabiendo todo y la escuela solo los confunde."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 32. Sacristán defiende que la ciencia exige elaboración didáctica para ser transmisible eficazmente."
+    },
+    {
+        "q": "521. La intermediación didáctica impone configuraciones cognitivas específicas. ¿Qué tensión genera ese proceso?",
+        "options": [
+            "a) La tensión entre la necesidad de adecuar el conocimiento para su enseñanza y el riesgo de deformarlo o empobrecerlo en 'típicos saberes escolares'.",
+            "b) La tensión entre el director del centro y el sindicato de profesores.",
+            "c) El conflicto entre el uso de tiza blanca o tiza de colores."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 32. Los saberes escolares pueden terminar siendo 'caricaturas' del saber original."
+    },
+    {
+        "q": "522. La diversidad de denominaciones (formación, areté, competencias) sobre los resultados del aprendizaje ¿qué implica?",
+        "options": [
+            "a) Implica que existen diferentes formas de valorar los logros, reflejando distintas orientaciones educativas y visiones de lo deseable.",
+            "b) Que los pedagogos no saben ponerse de acuerdo en el uso de un diccionario común.",
+            "c) Que los nombres no importan porque el aprendizaje siempre es el mismo fenómeno físico."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 41-42. Los resultados son logros del sujeto que se nombran según la filosofía pedagógica adoptada."
+    },
+    {
+        "q": "523. ¿Cuál es la condición 'sine qua non' que delimita la validez de diversificar la pedagogía en la escolaridad obligatoria?",
+        "options": [
+            "a) Que la diferenciación no introduzca más desigualdad entre los sujetos.",
+            "b) Que cada alumno tenga un profesor particular pagado por su familia.",
+            "c) Que la diversificación solo se aplique en las clases de educación física."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo III, página 62. Tratar igual a los desiguales produce fracaso; diversificar debe buscar la equidad."
+    },
+    {
+        "q": "525. ¿Qué implicación tiene concebir la selección de contenidos como una opción cultural y no como una cuestión técnica?",
+        "options": [
+            "a) Implica que la selección no es neutral y requiere una reflexión profunda sobre los valores y el modelo de sociedad que se quiere promover.",
+            "b) Que los técnicos del Ministerio no deben intervenir en el currículum.",
+            "c) Que los contenidos deben elegirse por sorteo para asegurar la imparcialidad."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 20. Los criterios curriculares deben ser marcos para la discusión profesional."
+    },
+    {
+        "q": "527. ¿Qué paradoja emerge al relacionar 'la democracia se practica' con la descripción de las aulas que hace Feito Alonso?",
+        "options": [
+            "a) La paradoja de que, aunque la democracia debería practicarse, el funcionamiento habitual de las aulas suele ser autoritario y silenciador.",
+            "b) Que los alumnos votan para elegir qué profesor les cae mejor.",
+            "c) Que no hay ninguna paradoja porque las escuelas son los lugares más democráticos del mundo."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 68. La democracia no se aprende escuchando, pero la escuela actual dificulta su ejercicio real."
+    },
+    {
+        "q": "529. Según Sacristán, ¿qué consecuencia tiene el enfoque tecnocrático al gestionar las luchas que refleja el currículum?",
+        "options": [
+            "a) Esconden las opciones culturales, epistémicas y políticas tras argumentos técnicos que no aclaran los conflictos subyacentes.",
+            "b) Logran resolver todos los conflictos de forma pacífica y definitiva.",
+            "c) Permiten que los padres de familia tomen todas las decisiones administrativas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 40-41. La tecnocracia invisibiliza el currículum como 'campo de batalla'."
+    },
+    {
+        "q": "530. ¿Qué significa que la discusión curricular bajo la experiencia subjetiva quede «muy pendiente del aprendizaje y menos de los contenidos»?",
+        "options": [
+            "a) Significa que no proporciona una dirección clara sobre qué cultura impartir, dejando la decisión a la maduración que el profesor vea en cada situación.",
+            "b) Que los estudiantes ya no necesitan libros porque solo importa lo que sientan.",
+            "c) Que el profesor debe dejar de enseñar para dedicarse solo a observar a sus alumnos jugar."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 44. Es una perspectiva que no proporciona una norma generalizable o proyecto cultural."
+    },
+    {
+        "q": "531. Un maestro omite en la prueba contenidos no desarrollados. ¿Qué principio de Perrenoud explica esto?",
+        "options": [
+            "a) El principio de que la enseñanza y la evaluación son dos caras de la misma moneda; el maestro evalúa lo que en realidad hizo con ellos.",
+            "b) El principio de pereza docente para no corregir temas difíciles.",
+            "c) Una infracción grave de la ley que obliga a evaluar el 100% del programa oficial."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 91. La evaluación formal estima el dominio del currículum real, no del formal abstracto."
+    },
+    {
+        "q": "532. Se considera normal organizar por asignaturas separadas. ¿Qué revela esto sobre las dimensiones estructurantes?",
+        "options": [
+            "a) Revela que son implícitas e invisibles para quienes actúan en la práctica, dándose por sentadas como si fueran naturales.",
+            "b) Revela que el cerebro humano está dividido físicamente por materias escolares.",
+            "c) Que los arquitectos escolares diseñan las aulas solo para materias individuales."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 33. Son opciones no necesarias con valor estructurante que podrían ser distintas."
+    },
+    {
+        "q": "533. Sacristán describe una estructura esencial de la práctica educativa moderna. ¿Qué la hace funcional como sistema?",
+        "options": [
+            "a) La articulación de dispositivos como el currículum (orden secuencial), la clasificación (clase/grado) y los métodos estandarizados.",
+            "b) El uso de uniformes de color azul y campanas de alta sonoridad.",
+            "c) El pago puntual de los salarios a los funcionarios del Ministerio."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 27-28. Estos 'inventos' forman el dispositivo para normalizar la enseñanza."
+    }
+];
+    </script>
+    <script src="codes.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>

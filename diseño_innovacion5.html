@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Preguntas - DISEÑO (BLOQUE 5)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN</h1>
+        <div class="subtitle">Examen de Ascenso 2026 - BLOQUE 5</div>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" class="back-link">&larr; Volver al Inicio</a>
+    </div>
+
+    <script>
+        window.quizData = [
+    {
+        "q": "534. Cuando se afirma que el currículum real es resultado de una negociación entre maestro y alumnos, ¿qué aspecto de esa negociación resulta más relevante para comprender su naturaleza?",
+        "options": [
+            "a) El control absoluto del docente sobre cada minuto de la clase.",
+            "b) Que los alumnos disponen de cierto control sobre el ritmo e intensidad del trabajo escolar, y el maestro tiene en cuenta sus preferencias y resistencias.",
+            "c) Que la negociación se limita exclusivamente al precio de los materiales escolares."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 95-96. El currículum real se configura por la confrontación de estrategias de ambos actores."
+    },
+    {
+        "q": "535. ¿Qué supone implícitamente la afirmación de Feito de que el proverbio chino «escucho y olvido, veo y recuerdo y hago y aprendo» sintetiza la crítica a la pedagogía transmisiva?",
+        "options": [
+            "a) Supone que el aprendizaje es más efectivo cuando se hace de manera activa y experimental, no solo escuchando pasivamente.",
+            "b) Que los estudiantes chinos tienen mejor memoria que los occidentales.",
+            "c) Que el docente debe dejar de hablar por completo y solo usar gestos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 75. Resalta la ineficacia del método transmisivo frente al aprendizaje por la acción."
+    },
+    {
+        "q": "539. Sacristán advierte que la incorporación del currículum a la tradición anglosajona no fue casual sino resultado de fuerzas sociales e ideológicas concretas. ¿Qué consecuencia epistemológica se desprende de esta afirmación?",
+        "options": [
+            "a) Que el currículum es un concepto puramente matemático y universal.",
+            "b) Que el currículum no es un concepto neutral, sino que está determinado por fuerzas sociales y su significado depende del contexto histórico y cultural.",
+            "c) Que el currículum solo debe estudiarse en lengua inglesa para ser comprendido."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 26. El currículum es una invención vinculada a supuestos eficientistas y sociales."
+    },
+    {
+        "q": "540. Cuando Bourdieu sostiene que la escuela actúa como «fuerza formadora de hábitos», ¿qué distingue ese aporte del simple dominio de saberes y saber hacer particulares?",
+        "options": [
+            "a) La capacidad de memorizar más de cien páginas de texto sin error.",
+            "b) Que la escuela forma hábitos de pensamiento, categorías y esquemas que permiten la comunicación y el entendimiento en el seno de una sociedad.",
+            "c) Que el hábito solo sirve para repetir rutinas físicas como sentarse correctamente."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 101-102. La escuela dota a los individuos de un programa homogéneo de percepción y acción."
+    },
+    {
+        "q": "542. ¿Qué rasgo del currículo moral escolar lleva a Perrenoud a afirmar que no puede considerarse verdaderamente oculto?",
+        "options": [
+            "a) Que está escrito con letras gigantes en la entrada de las escuelas.",
+            "b) La intuición de los adultos (padres, políticos) de que en la escuela se forman también mujeres y hombres para una sociedad.",
+            "c) Que es una materia que se evalúa con nota numérica obligatoriamente."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 97-98. La función de socialización es reconocida, aunque se formule en términos vagos."
+    },
+    {
+        "q": "543. ¿Qué distingue, en «El currículum real y el trabajo escolar», las normas de excelencia propias de las tareas discursivas menos estructuradas respecto a las de los ejercicios individuales?",
+        "options": [
+            "a) En las tareas discursivas se valora la iniciativa, compromiso personal y originalidad; en los individuales, la rapidez, atención a instrucciones y corrección.",
+            "b) No existe distinción, ya que en ambas solo importa no cometer faltas de ortografía.",
+            "c) Los ejercicios individuales son voluntarios y las tareas discursivas son obligatorias."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 108-109. Cada modalidad de trabajo impone sus propios rituales y criterios de calidad."
+    },
+    {
+        "q": "545. ¿Qué implica que el aprendizaje del sentido común forme parte del oficio de alumno, al igual que los demás aprendizajes del currículum oculto?",
+        "options": [
+            "a) Implica que el sentido común es un aprendizaje funcional para la organización escolar y prepara para la vida en otras organizaciones burocráticas.",
+            "b) Que el alumno ya no necesita estudiar asignaturas si tiene sentido común.",
+            "c) Que el sentido común se enseña mediante manuales de instrucciones específicos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 103-104. El 'oficio de alumno' integra rutinas intelectuales necesarias para la integración social."
+    },
+    {
+        "q": "547. Perrenoud sostiene que, en la práctica docente cotidiana, la valoración del «buen alumno» no se reduce al dominio de los contenidos curriculares. ¿Qué revela esta afirmación sobre los criterios de excelencia?",
+        "options": [
+            "a) Que el docente prefiere a los alumnos que traen regalos al aula.",
+            "b) Revela que el buen alumno es también quien se compromete en las actividades y respeta las reglas de conformidad, cooperación y comunicación.",
+            "c) Que la excelencia depende únicamente de la estatura física del estudiante."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 109-110. La excelencia escolar se mezcla con la conformidad a las normas morales y de trabajo."
+    },
+    {
+        "q": "551. ¿Qué argumento aporta Capra al debate sobre la globalización curricular que Feito incorpora para cuestionar la organización disciplinar de la escuela?",
+        "options": [
+            "a) El paso del pensamiento analítico al sistémico, donde las propiedades de las partes solo se comprenden en el contexto del conjunto.",
+            "b) Que los planetas influyen en la capacidad de concentración de los niños.",
+            "c) La necesidad de usar microscopios en todas las clases de primaria."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 75. El pensamiento sistémico encuadra los fragmentos en un todo superior."
+    },
+    {
+        "q": "553. ¿Cuál es la posición de Sacristán respecto de los modelos pedagógicos en referencia al currículo?",
+        "options": [
+            "a) Que el modelo tradicional es el único capaz de garantizar la calidad educativa.",
+            "b) Considera que el giro hacia el aprendizaje es importante pero insuficiente si no proporciona una dirección clara sobre qué cultura impartir.",
+            "c) Que los modelos pedagógicos son irrelevantes frente al uso de la tecnología."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 44. Advierte que enfocarse solo en el proceso puede dejar los contenidos en el vacío."
+    },
+    {
+        "q": "554. ¿Qué consecuencia puede inferirse del descubrimiento y expansión de las modernas tecnologías de impresión de imágenes en los libros de texto?",
+        "options": [
+            "a) Que la imagen se convierte a menudo en un elemento de ocupación de espacio sin cuidar la interacción real con el texto.",
+            "b) Que los libros de texto han logrado reemplazar a los maestros gracias a las fotos.",
+            "c) Que los niños ya no necesitan aprender a leer palabras, solo a interpretar dibujos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 118. La imagen suele actuar como un accesorio o 'relajación' del texto escrito."
+    },
+    {
+        "q": "555. Cuando se compara la cultura escolar con la cultura hospitalaria o carcelaria, ¿qué particularidad distingue la situación del estudiante?",
+        "options": [
+            "a) Que el estudiante es el único que puede salir de la institución por las tardes.",
+            "b) Que para los alumnos no hay demarcación clara entre la cultura escolar (currículum) y la cultura de la organización.",
+            "c) Que el estudiante no tiene ningún tipo de reglas que seguir, a diferencia de los presos."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 105. El aprendizaje de los contenidos encubre el aprendizaje de cómo funcionar en la institución."
+    },
+    {
+        "q": "560. Entre los aspectos sobre los que el poder regulador del currículum ejerce sus determinaciones figura el modelo de individuo normal. ¿Qué consecuencia tiene esto?",
+        "options": [
+            "a) Que se establece un estándar de normalidad respecto al cual se juzgará el éxito, el fracaso y quiénes cumplen con la institución.",
+            "b) Que todos los alumnos deben vestir de la misma forma para ser normales.",
+            "c) Que el currículum permite que cada niño defina su propia normalidad sin intervención adulta."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 27-28. El currículum asocia grados y edades para regular a las personas."
+    },
+    {
+        "q": "561. ¿Qué implica que la intersección entre cultura escolar y cultura de la organización escolar no sea ni nula ni total?",
+        "options": [
+            "a) Que existen aprendizajes que sirven tanto a los objetivos del plan de estudios como a las exigencias funcionales de la organización.",
+            "b) Que los profesores y los alumnos nunca se ponen de acuerdo en nada.",
+            "c) Que la escuela es un lugar donde no se aprende nada útil para la vida fuera de ella."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 106-107. Algunos saberes son funcionales para la escuela aunque no figuren en el programa."
+    },
+    {
+        "q": "562. Según Gimeno Sacristán, ¿qué implica asumir que la enseñanza de contenidos es la única meta de la escuela?",
+        "options": [
+            "a) Cometer una sinécdoque, reduciendo los fines de la educación (ciudadanía, solidaridad, tolerancia) a la mera transmisión de información.",
+            "b) Lograr la máxima eficiencia técnica posible en el sistema educativo.",
+            "c) Asegurar que todos los alumnos aprueben los exámenes de ingreso a la universidad."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 35. Los fines de la educación obligatoria desbordan la acepción clásica académica."
+    },
+    {
+        "q": "563. El caso de la enseñanza de la lengua que transitó del enfoque tradicional al estructuralismo y luego a la gramática generativa, generando fracaso, ¿qué principio cuestiona?",
+        "options": [
+            "a) Cuestiona el principio de que el último paradigma científico es siempre el más adecuado para la escuela, dada su posible complejidad excesiva.",
+            "b) Cuestiona que la gramática sea necesaria para hablar correctamente.",
+            "c) Que los maestros de lengua deben ser también licenciados en literatura clásica."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 19. Algunos paradigmas científicos están en construcción y no son trasladables automáticamente."
+    },
+    {
+        "q": "567. Sacristán identifica una paradoja en torno al debate curricular: su ausencia no indica acuerdo genuino sino algo cualitativamente distinto. ¿Qué revela esa ausencia?",
+        "options": [
+            "a) Revela que se está hurtando a la educación la posibilidad de participar en la discusión de conflictos culturales subyacentes.",
+            "b) Que todos los profesores piensan exactamente igual gracias a su excelente formación.",
+            "c) Que el currículum ha alcanzado la perfección y ya no necesita cambios."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, páginas 40-41. El currículum es un campo de batalla; el silencio es una falsa neutralidad."
+    },
+    {
+        "q": "569. ¿Qué implica que la excelencia escolar se identifique en la práctica con el ejercicio cualificado del oficio de alumno?",
+        "options": [
+            "a) Implica que la evaluación informal asegura que el alumno desempeñe su cometido rutinario, desligándose a veces de las finalidades educativas.",
+            "b) Que el alumno recibe un salario por estudiar de forma excelente.",
+            "c) Que solo los alumnos que quieren ser maestros en el futuro logran la excelencia."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 107. La evaluación suele centrarse en la conformidad con las rutinas burocráticas."
+    },
+    {
+        "q": "573. ¿Qué implica que la construcción del sentido común por la escuela sea en parte arbitraria?",
+        "options": [
+            "a) Implica que el sentido común es una construcción social que podría ser distinta, no algo natural ni universal.",
+            "b) Que el director de la escuela decide qué es lógico y qué no según su humor diario.",
+            "c) Que no tiene ninguna relación con la realidad de la sociedad fuera del aula."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 103. El sentido común escolar se define por la certidumbre de su propia visión del mundo."
+    },
+    {
+        "q": "576. Al ordenar el currículum se regula simultáneamente una serie de dimensiones (tiempo, evaluación, identidad). ¿Qué revela esto sobre su naturaleza?",
+        "options": [
+            "a) Revela que es un dispositivo de regulación total que estructura la escolarización y la vida en los centros.",
+            "b) Que es un simple folleto informativo sin capacidad real de mando.",
+            "c) Que su única función es decidir qué libros deben comprar los padres."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 28. El currículum impone una norma que abarca todos los aspectos del proceso."
+    },
+    {
+        "q": "578. En «El currículum real y el trabajo escolar», ¿qué rasgo justifica la comparación entre el trabajo escolar y ciertas actividades laborales?",
+        "options": [
+            "a) Que ambos se realizan por la búsqueda de remuneración (aprobación/éxito) y a menudo sin interés personal intrínseco.",
+            "b) Que en ambos casos se recibe un sueldo mensual por parte del Estado.",
+            "c) Que los niños y los obreros usan la misma maquinaria pesada."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 110. Se soporta el trabajo escolar para asegurar ventajas o evitar problemas."
+    },
+    {
+        "q": "580. En el análisis sobre los efectos de las clasificaciones escolares, ¿qué consecuencia paradójica se deriva de ese mecanismo?",
+        "options": [
+            "a) Que al intentar ordenar la diversidad, se termina señalando y legitimando las desigualdades mediante el etiquetado.",
+            "b) Que todos los alumnos terminan siendo idénticos al final de la secundaria.",
+            "c) Que las clasificaciones desaparecen espontáneamente cuando hay muchos alumnos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo III, página 58. La normalización absorbe una parte de la variabilidad pero genera 'ruido' desigual."
+    },
+    {
+        "q": "588. Una docente planifica su clase priorizando solo el programa oficial y la secuencia lógica de hechos. ¿Qué criterio descuida según Clemente Linuesa?",
+        "options": [
+            "a) El criterio psicológico (nivel de desarrollo y aprendizaje significativo) y el socioideológico (contexto sociocultural).",
+            "b) El criterio económico (costo de las fotocopias).",
+            "c) El criterio estético (color de las láminas)."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, páginas 19-20. Los contenidos deben ser próximos a la experiencia de los sujetos reales."
+    },
+    {
+        "q": "594. Perrenoud advierte que el alumno no percibe límites claros entre el currículum y la cultura de la organización. ¿Qué efecto produce esto?",
+        "options": [
+            "a) Que el aprendizaje de los contenidos encubre el aprendizaje necesario para mantener el papel dentro de la organización (oficio).",
+            "b) Que el alumno se confunde y piensa que está en un hospital en lugar de una escuela.",
+            "c) Que los estudiantes aprenden más rápido al no tener reglas que los limiten."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 105. La cultura de la organización se asimila a través de la práctica diaria."
+    },
+    {
+        "q": "2472. Según el texto, ¿a qué proceso histórico es inherente el bajo rendimiento escolar como fenómeno reconocible?",
+        "options": [
+            "a) A la escolarización universal real, que hace aparecer la idea de fracaso como una lacra interna.",
+            "b) Al descubrimiento de la electricidad en las aulas.",
+            "c) A la invención de los exámenes de opción múltiple por parte de los psicólogos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo III, página 54. El fracaso escolar tiene poco más de medio siglo de historia."
+    }
+];
+    </script>
+    <script src="codes.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>

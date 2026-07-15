@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Preguntas - DISEÑO (BLOQUE 1)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Banco de Preguntas - DISEÑO, DESARROLLO E INNOVACIÓN</h1>
+        <div class="subtitle">Examen de Ascenso 2026 - BLOQUE 1</div>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" class="back-link">&larr; Volver al Inicio</a>
+    </div>
+
+    <script>
+        window.quizData = [
+    {
+        "q": "35. Perrenoud distingue entre currículum formal y currículum real señalando que no son de la misma naturaleza. ¿Qué diferencia estructural fundamental explica que ambos currículums operen en planos distintos dentro del sistema educativo?",
+        "options": [
+            "a) El currículum formal es una imagen de la cultura digna de transmitirse; el currículum real es un conjunto de experiencias, tareas y actividades que originan los aprendizajes.",
+            "b) El currículum real es la ley escrita por el Estado, mientras que el formal es lo que el profesor decide enseñar cada día.",
+            "c) No existe diferencia, ya que el currículum real es la ejecución exacta y sin cambios del plan de estudios oficial."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 94. El currículum formal es un plan ideal; el real es una transposición pragmática en la acción."
+    },
+    {
+        "q": "45. Cuando una institución educativa adapta e incluso recrea la normativa externa a sus características concretas, esto refleja principalmente:",
+        "options": [
+            "a) La falta de respeto a las leyes educativas nacionales.",
+            "b) La autonomía del centro y su capacidad para ejercer decisiones curriculares comportándose como un organismo.",
+            "c) Un error administrativo que debe ser corregido por el Ministerio de Educación."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, páginas 16-17. El centro como unidad de análisis potencia la calidad mediante su capacidad de innovación propia."
+    },
+    {
+        "q": "47. El desplazamiento en el modo de formular las finalidades educativas entre el siglo XIX y la actualidad expresa:",
+        "options": [
+            "a) El paso de una educación centrada en la disciplina y el patriotismo hacia una centrada en la expansión personal, autonomía y creatividad.",
+            "b) Una pérdida de valores morales que afecta la calidad del sistema educativo actual.",
+            "c) El cambio del uso de libros de papel por el uso obligatorio de tablets en el aula."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 98. Las finalidades actuales abrazan la psicología del desarrollo y la identidad personal."
+    },
+    {
+        "q": "4. Según la definición de estilo de aprendizaje como conjunto de elementos exteriores que influyen en el contexto, ¿cuáles son los indicadores estables que los alumnos perciben, interaccionan y responden a sus ambientes?",
+        "options": [
+            "a) Los rasgos cognitivos, afectivos y fisiológicos.",
+            "b) La marca de los útiles escolares y el nivel económico de la familia.",
+            "c) El número de horas que el estudiante pasa frente a una pantalla."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 23. Se cita la definición de Keefe sobre indicadores estables de interacción."
+    },
+    {
+        "q": "49. La cultura escolar, tal como opera en la práctica pedagógica concreta, se caracteriza por:",
+        "options": [
+            "a) Ser una construcción cultural especial, 'curricularizada', seleccionada y empaquetada bajo moldes sui generis.",
+            "b) Ser una copia fiel y exacta de los descubrimientos científicos de último momento.",
+            "c) Estar aislada de cualquier influencia política o social del entorno."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 30. El conocimiento escolar es una realidad modelada por los usos y contextos institucionales."
+    },
+    {
+        "q": "50. Respecto al valor del conocimiento, ¿cuál es la diferencia fundamental entre la posición realista y la relativista?",
+        "options": [
+            "a) La realista cree que el conocimiento refleja una realidad externa fiable; la relativista lo ve como una construcción social con valores dominantes.",
+            "b) La realista solo admite libros de texto, mientras que la relativista admite el uso de internet.",
+            "c) La realista es para escuelas privadas y la relativista para escuelas públicas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 14. Son dos formas contrapuestas de entender la relevancia del conocimiento educativo."
+    },
+    {
+        "q": "52. La afirmación de que en sociedades medianamente complejas el ámbito de la experiencia personal directa es muy reducido, ¿qué estereotipo cultural presupone?",
+        "options": [
+            "a) Que el aprendizaje solo es posible a través del juego espontáneo.",
+            "b) Que la experiencia codificada (escritura, imagen) es la única forma de acceder a lo que otros pensaron o sintieron.",
+            "c) Que las personas ya no son capaces de aprender por sí mismas sin ayuda de un maestro."
+        ],
+        "correct": 1,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 116. Esta limitación justifica la existencia de la escolaridad alfabetizadora."
+    },
+    {
+        "q": "55. Cuando el currículum formal se describe como una «trama» y la enseñanza como un «tejido», la metáfora implica que el paso de uno al otro requiere:",
+        "options": [
+            "a) Un trabajo permanente de reinvención, ilustración y concreción por parte del maestro.",
+            "b) Comprar materiales textiles para las clases de manualidades.",
+            "c) Seguir el manual del profesor de forma mecánica y sin realizar ningún cambio."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 92. El maestro 'teje' la práctica diaria a partir de la trama abstracta del plan oficial."
+    },
+    {
+        "q": "58. Para construir una representación realista del currículum real, Perrenoud propone abandonar la oposición entre currículum manifiesto y oculto en favor de:",
+        "options": [
+            "a) Una gradación continua, yendo desde lo más patente a lo más oculto sin solución de continuidad.",
+            "b) Ignorar por completo el currículum oculto para centrarse solo en los exámenes.",
+            "c) Un sistema de cámaras que vigilen todas las acciones del docente."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 99. Los aprendizajes se sitúan en un espectro que va de lo prescrito a lo inconsciente."
+    },
+    {
+        "q": "62. Cuando el currículum transita por distintas instancias de decisión, su contenido no permanece intacto. ¿Qué proceso caracteriza ese tránsito?",
+        "options": [
+            "a) El proceso de transposición pragmática y la interpretación de los docentes.",
+            "b) Un proceso de fotocopiado masivo por parte de la administración.",
+            "c) El cumplimiento estricto y literal de las órdenes ministeriales."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 92-94. El currículum se reconoce y transforma en el proceso de su desarrollo."
+    },
+    {
+        "q": "63. ¿Qué relación establece Feito entre la formación docente y la autonomía curricular de los centros?",
+        "options": [
+            "a) Si el profesorado está bien formado, es más fácil incrementar los niveles de autonomía curricular del centro.",
+            "b) La formación docente es irrelevante para la autonomía, ya que esta depende solo del director.",
+            "c) A mayor formación docente, menos autonomía debe tener el centro para evitar errores."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 88. Países con docentes bien formados, como Finlandia, tienen currículos oficiales reducidos."
+    },
+    {
+        "q": "67. La caracterización de la imagen como una llamada de atención para relajarse del proceso de descodificar la escritura revela:",
+        "options": [
+            "a) Una visión donde el texto es lo fundamental y la imagen es solo un complemento secundario.",
+            "b) Que las imágenes son más importantes que las palabras en la educación moderna.",
+            "c) Que los niños de hoy ya no saben leer textos largos sin dibujos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 118. Refleja la tradición de la metodología 'libresca' que infravalora lo visual."
+    },
+    {
+        "q": "68. La afirmación de que la experiencia directa genera un conocimiento seguro e imborrable revela un sesgo epistemológico que:",
+        "options": [
+            "a) Otorga un valor superior a la experiencia directa frente a la experiencia codificada.",
+            "b) Niega la posibilidad de aprender a través de los libros.",
+            "c) Considera que el único conocimiento válido es el que se obtiene en el laboratorio."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo VI, página 116. Gimeno analiza cómo valoramos la vivencia personal sobre el saber transmitido."
+    },
+    {
+        "q": "72. Si una maestra presenta los contenidos como verdades históricamente construidas, según «Diseñar el currículum», ¿qué decisión toma?",
+        "options": [
+            "a) Una decisión basada en el criterio socioideológico, viendo la enseñanza como opción cultural.",
+            "b) Una decisión técnica basada únicamente en el ahorro de tiempo.",
+            "c) Una infracción legal por no presentar los contenidos como verdades absolutas."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 19. El sentido dado a las disciplinas (absolutas o construidas) es una opción de valor."
+    },
+    {
+        "q": "74. La tensión entre diferenciación individualizadora y socialización homogeneizadora en la educación se presenta como:",
+        "options": [
+            "a) Una de las contradicciones que hay que resolver con equilibrios siempre inestables.",
+            "b) Un problema que ya fue resuelto por la pedagogía tradicional en el siglo pasado.",
+            "c) Un requisito burocrático que no afecta la vida real de los estudiantes."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo III, página 52. La escuela debe conciliar el proyecto común con el respeto a la singularidad."
+    },
+    {
+        "q": "77. ¿Qué paradoja encierra que un texto escolar dedique dos tercios a la lingüística y solo uno a toda la literatura de los siglos XIX y XX?",
+        "options": [
+            "a) Se pretende crear un público lector, pero el resumen sucinto hace imposible acercarse a la obra de los autores.",
+            "b) Que los estudiantes aprenden más literatura leyendo menos páginas.",
+            "c) Que la lingüística es la base necesaria para disfrutar de cualquier novela."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo IV, página 72. El academicismo fragmentado impide la formación de un hábito lector real."
+    },
+    {
+        "q": "90. Cuando un alumno aprende a vivir en un espacio superpoblado y a diferir la satisfacción de sus deseos, ¿qué está adquiriendo?",
+        "options": [
+            "a) El oficio de alumno y las rutinas del currículum oculto.",
+            "b) Malos hábitos que deben ser corregidos por un psicólogo escolar.",
+            "c) Una capacitación técnica para trabajar en fábricas de producción masiva."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 100. Aprender a 'vivir en una masa' es parte de la socialización escolar invisible."
+    },
+    {
+        "q": "92. Según Eggleston, ¿qué aprendizaje produce regularmente el funcionamiento escolar al margen de los objetivos oficiales?",
+        "options": [
+            "a) Aprender a dejarse evaluar por otros y a satisfacer expectativas ajenas.",
+            "b) Aprender los nombres de todos los ríos de Europa en orden alfabético.",
+            "c) Aprender a usar programas de diseño gráfico avanzado."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 100-101. Son aprendizajes que favorecen el mantenimiento del orden institucional."
+    },
+    {
+        "q": "94. ¿Cuál de las siguientes situaciones ejemplifica lo que Boudon denomina como 'efecto perverso'?",
+        "options": [
+            "a) Prácticas que producen aprendizajes ajenos al proyecto didáctico del maestro (ej. aprender pasividad).",
+            "b) Un estudiante que saca nota máxima sin haber estudiado nada.",
+            "c) El uso de uniformes de colores muy llamativos que distraen a los alumnos."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 96-97. Son resultados no deseados pero generados por la propia estructura escolar."
+    },
+    {
+        "q": "98. Según Perrenoud, hacer visible lo que estaba oculto en el currículum no conduce a su eliminación sino a:",
+        "options": [
+            "a) El debate y la polémica sobre su legitimidad y significación.",
+            "b) La sanción inmediata de los profesores que lo practicaban.",
+            "c) Un aumento automático en el rendimiento académico de los estudiantes."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 99. La visibilidad permite cuestionar la arbitrariedad de lo que se daba por sentado."
+    },
+    {
+        "q": "100. En «El currículum real y el trabajo escolar», el currículum formal es una imagen de la cultura, mientras que el real es:",
+        "options": [
+            "a) Un conjunto de experiencias, tareas y actividades que originan los aprendizajes.",
+            "b) El registro de asistencia y las notas finales de los alumnos.",
+            "c) El reglamento de faltas y sanciones que rige la conducta en el aula."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, página 94. El currículum real es la praxis, lo que efectivamente sucede."
+    },
+    {
+        "q": "101. Según Sacristán, ¿qué representó el currículo para la crítica progresista frente al conocimiento academicista?",
+        "options": [
+            "a) La denuncia de la inadecuación del saber escolar para las necesidades reales y el desarrollo del alumno.",
+            "b) Una oportunidad para incluir más horas de latín y griego en la primaria.",
+            "c) La defensa absoluta de los exámenes de opción múltiple como único método."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo II, página 43. Se opuso a los contenidos 'logocéntricos' buscando una escuela 'a la medida'."
+    },
+    {
+        "q": "108. Un director aplica criterios de selección de contenidos como una 'lista de verificación' mecánica. Según el texto, ¿qué error comete?",
+        "options": [
+            "a) Tratar la selección como cuestión técnica cuando es una opción cultural y marco de discusión.",
+            "b) Olvidar poner la firma y el sello oficial en la lista de verificación.",
+            "c) No incluir suficientes contenidos de tecnología digital en la lista."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 20. Los criterios deben orientar la reflexión docente, no sustituirla."
+    },
+    {
+        "q": "112. Según «Diseñar el currículum», ¿qué ocurre cuando los niveles de los estudiantes frenan el trabajo de ciertos contenidos?",
+        "options": [
+            "a) Debe ser un reto adecuarlos para que sean asimilados sin acumular deficiencias básicas.",
+            "b) El profesor debe abandonar esos contenidos y pasar al siguiente tema inmediatamente.",
+            "c) Los alumnos deben ser expulsados del sistema para no retrasar al grupo."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo I, página 20. El criterio psicológico evalúa carencias para ajustar la intervención pedagógica."
+    },
+    {
+        "q": "113. Estudiantes trabajan con lentitud y el maestro deja temas sin cubrir para profundizar otros. ¿Qué concepto explica esto?",
+        "options": [
+            "a) La transposición pragmática y la negociación del trabajo entre maestro y alumnos.",
+            "b) Una falta de planificación profesional por parte del docente.",
+            "c) La obligación legal de cumplir el programa al 100% sin importar el ritmo."
+        ],
+        "correct": 0,
+        "retro": "Libro: Diseño, desarrollo e innovación del currículum. Capítulo V, páginas 94-96. El volumen de trabajo es independiente de la sola voluntad docente."
+    }
+];
+    </script>
+    <script src="codes.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>
