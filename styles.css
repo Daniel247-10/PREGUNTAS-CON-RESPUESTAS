@@ -256,6 +256,63 @@ nav.hub a.completado:hover {
     border: 1px solid #ffeeba;
 }
 
+/* ===== Botones de Audio ===== */
+.audio-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.audio-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.6);
+}
+
+.audio-btn:active {
+    transform: translateY(0);
+}
+
+/* Botón principal de control de audio del cuestionario */
+.audio-control-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 28px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    box-shadow: 0 4px 15px rgba(245, 87, 108, 0.5);
+    max-width: 300px;
+    text-align: center;
+}
+
+.audio-control-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(245, 87, 108, 0.7);
+}
+
+.feedback-audio-btn {
+    margin-top: 10px;
+    margin-bottom: 0;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    box-shadow: 0 2px 8px rgba(245, 87, 108, 0.4);
+}
+
+.feedback-audio-btn:hover {
+    box-shadow: 0 4px 12px rgba(245, 87, 108, 0.6);
+}
+
 .back-link {
     display: block;
     text-align: center;
